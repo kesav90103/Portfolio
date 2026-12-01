@@ -1,0 +1,140 @@
+/* ============================================================
+   RESPONSIVE — CodeForge Mobile-First Breakpoints
+   ============================================================ */
+
+/* ── Tablet / Small Desktop: ≤ 1024px ── */
+@media (max-width: 1024px) {
+  .about-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .about-profile-cell {
+    border-bottom: 1px solid var(--clr-border);
+  }
+
+  .project-card__split {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid,
+  .journey-grid,
+  .interests-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Tablet: ≤ 860px ── */
+@media (max-width: 860px) {
+  :root {
+    --section-padding: 4rem;
+  }
+
+  .edu-grid,
+  .projects-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    background: var(--clr-bg-deep);
+    border-bottom: 1px solid var(--clr-border);
+    padding: var(--space-4) var(--space-6);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+}
+
+/* ── Mobile: ≤ 580px ── */
+@media (max-width: 580px) {
+  :root {
+    --section-padding: 3.25rem;
+  }
+
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .page-shell {
+    border-inline: none;
+  }
+
+  .hero-content {
+    padding-top: var(--space-4);
+    padding-bottom: var(--space-10);
+  }
+
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid,
+  .journey-grid,
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-card__meta {
+    align-items: flex-start;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .resume-paper {
+    padding: 20px 18px;
+  }
+
+  .nav-resume-label {
+    display: none;
+  }
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}

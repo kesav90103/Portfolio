@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chennakesava Naidu Bandaru — Computer Engineering Student, Python Developer, IT Enthusiast. Personal portfolio showcasing projects, skills, and journey." />
+  <meta name="author"      content="Chennakesava Naidu Bandaru" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Chennakesava Naidu Bandaru | Portfolio</title>
+
+  <!-- Google Fonts (Geist & Geist Mono — CodeForge typography + Inter fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets (load order matters) -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/extras.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-theme="dark">
+
+  <!--
+    ════════════════════════════════════════════════════════
+    APP ROOT — All HTML is rendered here by src/app.js
+    ════════════════════════════════════════════════════════
+  -->
+  <div id="app">
+
+    <!-- Loading screen — removed by app.js after boot -->
+    <div id="app-loader" class="app-loader">
+      <div class="loader-logo">
+        <span class="logo-bracket">&lt;/&gt;</span> Kesav
+      </div>
+      <div class="loader-bar">
+        <div class="loader-bar__fill"></div>
+      </div>
+      <p class="loader-label">Initializing portfolio…</p>
+    </div>
+
+  </div><!-- /#app -->
+
+
+  <!--
+    ════════════════════════════════════════════════════════
+    SCRIPT LOAD ORDER — dependency-ordered, NO modules
+    (works with file:// and any HTTP server)
+    ════════════════════════════════════════════════════════
+  -->
+
+  <!-- Layer 1: Data -->
+  <script src="data/portfolio.js"></script>
+
+  <!-- Layer 2: Core utilities -->
+  <script src="src/utils/dom.js"></script>
+  <script src="src/store.js"></script>
+  <script src="src/api.js"></script>
+  <script src="src/utils/resume-builder.js"></script>
+
+  <!-- Layer 3: Components -->
+  <script src="src/components/Navbar.js"></script>
+  <script src="src/components/Hero.js"></script>
+  <script src="src/components/About.js"></script>
+  <script src="src/components/Education.js"></script>
+  <script src="src/components/Skills.js"></script>
+  <script src="src/components/Projects.js"></script>
+  <script src="src/components/Journey.js"></script>
+  <script src="src/components/Demo.js"></script>
+  <script src="src/components/Interests.js"></script>
+  <script src="src/components/Contact.js"></script>
+  <script src="src/components/Footer.js"></script>
+  <script src="src/components/ResumeModal.js"></script>
+
+  <!-- Layer 4: Visual effects -->
+  <script src="src/effects/particles.js"></script>
+  <script src="src/effects/scroll-reveal.js"></script>
+  <script src="src/effects/spotlight.js"></script>
+
+  <!-- Layer 5: Router -->
+  <script src="src/router.js"></script>
+
+  <!-- Layer 6: App bootstrap — MUST load last -->
+  <script src="src/app.js"></script>
+
+</body>
+</html>
